@@ -1,16 +1,16 @@
 {
   "duplicates": 0,
-  "generated_at": "2026-12-09T07:39:28+00:00",
-  "latest_market_date": "2026-12-08",
+  "generated_at": "2026-12-10T11:15:34+00:00",
+  "latest_market_date": "2026-12-09",
   "null_prices": 0,
-  "rows": 21295,
+  "rows": 21300,
   "status": "healthy",
   "symbol_rows": {
-    "AAPL": 4259,
-    "IWM": 4259,
-    "NVDA": 4259,
-    "QQQ": 4259,
-    "SPY": 4259
+    "AAPL": 4260,
+    "IWM": 4260,
+    "NVDA": 4260,
+    "QQQ": 4260,
+    "SPY": 4260
   },
   "symbols": 5
 }
