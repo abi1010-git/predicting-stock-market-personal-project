@@ -22,67 +22,67 @@
     "volume_zscore_20d"
   ],
   "first_model_date": "2010-03-16",
-  "last_model_date": "2026-12-10",
-  "model_rows": 4212,
+  "last_model_date": "2026-12-17",
+  "model_rows": 4217,
   "models": {
     "catboost": {
       "backtest": {
-        "buy_hold_total_return": 3.982268931601056,
-        "exposure": 0.6680911680911681,
+        "buy_hold_total_return": 3.9695295412358655,
+        "exposure": 0.6737891737891738,
         "periods": 702,
-        "strategy_total_return": 1.7685100362970751,
-        "trades": 220
+        "strategy_total_return": 1.9978963699915249,
+        "trades": 219
       },
       "classification": {
-        "accuracy": 0.5524216524216524,
-        "balanced_accuracy": 0.4981861680466947,
-        "log_loss": 0.7266090355282087,
-        "roc_auc": 0.5066943803447808
+        "accuracy": 0.5572649572649573,
+        "balanced_accuracy": 0.5027214230216603,
+        "log_loss": 0.7233857892694824,
+        "roc_auc": 0.5119238551439222
       }
     },
     "logistic_regression": {
       "backtest": {
-        "buy_hold_total_return": 3.982268931601056,
-        "exposure": 0.8803418803418803,
+        "buy_hold_total_return": 3.9695295412358655,
+        "exposure": 0.8717948717948718,
         "periods": 702,
-        "strategy_total_return": 2.383765571123273,
-        "trades": 145
+        "strategy_total_return": 2.5099159617659867,
+        "trades": 147
       },
       "classification": {
-        "accuracy": 0.5951566951566951,
-        "balanced_accuracy": 0.49690002714809284,
-        "log_loss": 0.6773959317764968,
-        "roc_auc": 0.4955259942989005
+        "accuracy": 0.5948717948717949,
+        "balanced_accuracy": 0.4965688176346175,
+        "log_loss": 0.6773356121274496,
+        "roc_auc": 0.4953275025126703
       }
     },
     "majority_baseline": {
       "backtest": {
-        "buy_hold_total_return": 3.982268931601056,
+        "buy_hold_total_return": 3.9695295412358655,
         "exposure": 1.0,
         "periods": 702,
-        "strategy_total_return": 3.97985966057007,
+        "strategy_total_return": 3.967056603252269,
         "trades": 1
       },
       "classification": {
-        "accuracy": 0.603988603988604,
+        "accuracy": 0.6042735042735042,
         "balanced_accuracy": 0.5,
-        "log_loss": 0.6721510651570897,
-        "roc_auc": 0.4861829781457853
+        "log_loss": 0.6720699658249145,
+        "roc_auc": 0.48665611701558925
       }
     },
     "random_forest": {
       "backtest": {
-        "buy_hold_total_return": 3.982268931601056,
+        "buy_hold_total_return": 3.9695295412358655,
         "exposure": 0.23646723646723647,
         "periods": 702,
-        "strategy_total_return": 0.4635347835466206,
-        "trades": 156
+        "strategy_total_return": 0.31615264250864583,
+        "trades": 162
       },
       "classification": {
-        "accuracy": 0.5014245014245015,
-        "balanced_accuracy": 0.4896599701370979,
-        "log_loss": 0.7046160126127116,
-        "roc_auc": 0.4955507669336229
+        "accuracy": 0.49886039886039885,
+        "balanced_accuracy": 0.48831086440948934,
+        "log_loss": 0.705554033915246,
+        "roc_auc": 0.4930061040661302
       }
     }
   },
